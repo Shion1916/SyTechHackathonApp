@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Automaton Grid: navy + brass, editorial */
+    --background: 215 22% 92%;          /* tertiary cool gray */
+    --foreground: 211 42% 18%;          /* deep navy */
+
+    --card: 0 0% 100%;
+    --card-foreground: 211 42% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 211 42% 18%;
+
+    --primary: 211 42% 18%;             /* deep navy #1a2e40 */
+    --primary-foreground: 215 22% 92%;
+
+    --secondary: 210 22% 39%;           /* muted slate #4d667a */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 215 22% 88%;
+    --muted-foreground: 210 22% 39%;
+
+    --accent: 31 33% 53%;               /* brushed brass #b38b5d */
+    --accent-foreground: 211 42% 18%;
+
+    --destructive: 0 56% 50%;           /* subtle crimson #c13e3e */
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 152 36% 38%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 215 18% 82%;
+    --input: 215 18% 82%;
+    --ring: 31 33% 53%;
+
+    --radius: 0.5rem;
+
+    /* Class block palette (editorial muted) */
+    --class-1: 31 33% 53%;     /* brass */
+    --class-2: 211 42% 30%;    /* navy */
+    --class-3: 210 22% 39%;    /* slate */
+    --class-4: 152 30% 38%;    /* sage */
+    --class-5: 350 35% 50%;    /* dusty rose */
+    --class-6: 25 45% 45%;     /* burnt sienna */
+    --class-7: 260 18% 45%;    /* dusty plum */
+
+    --shadow-soft: 0 1px 2px hsl(211 42% 18% / 0.06), 0 4px 12px hsl(211 42% 18% / 0.04);
+    --shadow-card: 0 2px 8px hsl(211 42% 18% / 0.08);
+
+    --sidebar-background: 211 42% 18%;
+    --sidebar-foreground: 215 22% 88%;
+    --sidebar-primary: 31 33% 53%;
+    --sidebar-primary-foreground: 211 42% 18%;
+    --sidebar-accent: 211 42% 24%;
+    --sidebar-accent-foreground: 31 33% 65%;
+    --sidebar-border: 211 42% 24%;
+    --sidebar-ring: 31 33% 53%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+  h1, h2, h3, h4 {
+    @apply font-serif tracking-tight;
+  }
+}
